@@ -50,7 +50,7 @@
     "@jest/globals": "^29.7.0",
     "@react-native/jest-preset": "^0.86.2",
     "@testing-library/react-native": "^14.0.1",
-    "babel-jest": "^29.7.0",
+    "babel-jest": "^30.4.1",
     "eslint": "^9.39.5",
     "eslint-config-expo": "^57.0.1",
     "eslint-config-prettier": "^10.1.8",
