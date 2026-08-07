@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# local MCP tooling config (never commit — machine-specific)
+.mcp-runtime.json
+*.project-mcp.json
