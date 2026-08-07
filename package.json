@@ -20,7 +20,8 @@
     "preset": "jest-expo",
     "setupFilesAfterEnv": [
       "<rootDir>/jest.setup.js"
-    ]
+    ],
+    "forceExit": true
   },
   "dependencies": {
     "@expo/vector-icons": "^15.0.3",

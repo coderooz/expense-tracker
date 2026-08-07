@@ -24,7 +24,7 @@ A React Native (Expo) mobile application for tracking personal expenses.
 
 ## Prerequisites
 
-- Node.js 20+ (see `.nvmrc`)
+- Node.js 22+ (see `.nvmrc`)
 - npm (uses `legacy-peer-deps` — see `.npmrc`)
 - A Firebase project (optional — required for auth and data sync)
 

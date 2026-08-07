@@ -24,7 +24,7 @@ npm run export      # Export bundles (android/ios/web)
 
 ## Environment
 
-- Node.js 20+ (`.nvmrc` = 20)
+- Node.js 22+ (`.nvmrc` = 22)
 - npm with `legacy-peer-deps=true` (`.npmrc`)
 - Firebase config via `EXPO_PUBLIC_FIREBASE_*` env vars (`.env`, gitignored)
 - `.env.example` holds placeholder keys — never commit `.env`

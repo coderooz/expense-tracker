@@ -7,7 +7,7 @@ project, run quality checks, and submit changes.
 
 Requirements:
 
-- Node.js 20+ (see `.nvmrc`)
+- Node.js 22+ (see `.nvmrc`)
 - npm (the project uses `legacy-peer-deps` — see `.npmrc`)
 
 ```bash
