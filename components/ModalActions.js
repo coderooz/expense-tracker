@@ -1,42 +1,29 @@
-import React from 'react'
-import { StyleSheet, View, Text, TouchableOpacity, Modal } from 'react-native'
+import React from 'react';
+import { StyleSheet, View, Text, TouchableOpacity, Modal } from 'react-native';
 
 const ModalActions = ({ visible, onClose, onEdit, onDelete }) => {
   return (
-    <Modal
-      transparent={true}
-      visible={visible}
-      onRequestClose={onClose}
-    >
+    <Modal transparent={true} visible={visible} onRequestClose={onClose}>
       <View style={styles.centeredView}>
         <View style={styles.modalView}>
           <Text style={styles.modalText}>Choose an action</Text>
-          
-          <TouchableOpacity
-            style={[styles.button, styles.buttonOpen]}
-            onPress={onEdit}
-          >
+
+          <TouchableOpacity style={[styles.button, styles.buttonOpen]} onPress={onEdit}>
             <Text style={styles.textStyle}>Edit</Text>
           </TouchableOpacity>
-          
-          <TouchableOpacity
-            style={[styles.button, styles.buttonClose]}
-            onPress={onDelete}
-          >
+
+          <TouchableOpacity style={[styles.button, styles.buttonClose]} onPress={onDelete}>
             <Text style={styles.textStyle}>Delete</Text>
           </TouchableOpacity>
-          
-          <TouchableOpacity
-            style={[styles.button, styles.buttonClose]}
-            onPress={onClose}
-          >
+
+          <TouchableOpacity style={[styles.button, styles.buttonClose]} onPress={onClose}>
             <Text style={styles.textStyle}>Cancel</Text>
           </TouchableOpacity>
         </View>
       </View>
     </Modal>
-  )
-}
+  );
+};
 
 const styles = StyleSheet.create({
   centeredView: {
@@ -83,6 +70,6 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     fontSize: 18,
   },
-})
+});
 
-export default ModalActions
+export default ModalActions;

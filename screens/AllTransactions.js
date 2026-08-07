@@ -1,13 +1,13 @@
-import React, { useState } from 'react'
-import { StyleSheet, View, Text, FlatList, TouchableOpacity } from 'react-native'
-import { StatusBar } from 'expo-status-bar'
+import React, { useState } from 'react';
+import { StyleSheet, View, Text, FlatList } from 'react-native';
+import { StatusBar } from 'expo-status-bar';
 
 export default function AllTransactions() {
   const [transactions] = useState([
     { id: '1', description: 'Groceries', amount: 50, type: 'expense', date: '2026-04-20' },
     { id: '2', description: 'Salary', amount: 3000, type: 'income', date: '2026-04-19' },
     { id: '3', description: 'Transport', amount: 20, type: 'expense', date: '2026-04-18' },
-  ])
+  ]);
 
   const renderItem = ({ item }) => (
     <View style={styles.transactionItem}>
@@ -19,7 +19,7 @@ export default function AllTransactions() {
         {item.type === 'income' ? '+' : '-'}${item.amount}
       </Text>
     </View>
-  )
+  );
 
   return (
     <View style={styles.container}>
@@ -29,14 +29,10 @@ export default function AllTransactions() {
           <Text>No transactions yet</Text>
         </View>
       ) : (
-        <FlatList
-          data={transactions}
-          keyExtractor={(item) => item.id}
-          renderItem={renderItem}
-        />
+        <FlatList data={transactions} keyExtractor={(item) => item.id} renderItem={renderItem} />
       )}
     </View>
-  )
+  );
 }
 
 const styles = StyleSheet.create({
@@ -81,4 +77,4 @@ const styles = StyleSheet.create({
   expense: {
     color: 'red',
   },
-})
+});

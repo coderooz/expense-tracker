@@ -1,0 +1,44 @@
+# Repository settings (managed via github/settings app or applied manually with gh)
+
+repository:
+  name: expense-tracker
+  description: A React Native (Expo) expense tracking app with Firebase auth and Firestore
+  homepage: ''
+  has_issues: true
+  has_projects: true
+  has_wiki: false
+  has_downloads: true
+  default_branch: main
+  allow_squash_merge: true
+  allow_merge_commit: false
+  allow_rebase_merge: false
+  allow_auto_merge: true
+  delete_branch_on_merge: true
+  enable_automated_security_fixes: true
+  enable_vulnerability_alerts: true
+
+labels:
+  - name: bug
+    color: d73a4a
+    description: Something isn't working
+  - name: enhancement
+    color: a2eeef
+    description: New feature or request
+  - name: documentation
+    color: 0075ca
+    description: Improvements or additions to documentation
+  - name: dependencies
+    color: 0366d6
+    description: Pull requests that update a dependency file
+  - name: ci
+    color: 0e8a16
+    description: Changes to CI configuration and scripts
+  - name: good first issue
+    color: 7057ff
+    description: Good for newcomers
+  - name: help wanted
+    color: 008672
+    description: Extra attention is needed
+  - name: stale
+    color: ffffff
+    description: Inactive, scheduled for closure

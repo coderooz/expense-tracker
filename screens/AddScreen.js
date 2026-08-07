@@ -1,34 +1,34 @@
-import React, { useState } from 'react'
-import { StyleSheet, View, Text, TextInput, TouchableOpacity } from 'react-native'
-import { StatusBar } from 'expo-status-bar'
+import React, { useState } from 'react';
+import { StyleSheet, View, Text, TextInput, TouchableOpacity } from 'react-native';
+import { StatusBar } from 'expo-status-bar';
 
 export default function AddScreen() {
-  const [description, setDescription] = useState('')
-  const [amount, setAmount] = useState('')
-  const [type, setType] = useState('expense')
+  const [description, setDescription] = useState('');
+  const [amount, setAmount] = useState('');
+  const [type, setType] = useState('expense');
 
   const handleAdd = () => {
     if (!description || !amount) {
-      alert('Please enter description and amount.')
-      return
+      alert('Please enter description and amount.');
+      return;
     }
     // Handle add transaction logic here
-    console.log({ description, amount, type })
-  }
+    console.log({ description, amount, type });
+  };
 
   return (
     <View style={styles.container}>
       <StatusBar style="auto" />
       <Text style={styles.title}>Add Transaction</Text>
-      
+
       <View style={styles.typeContainer}>
-        <TouchableOpacity 
+        <TouchableOpacity
           style={[styles.typeButton, type === 'expense' && styles.typeButtonActive]}
           onPress={() => setType('expense')}
         >
           <Text style={styles.typeButtonText}>Expense</Text>
         </TouchableOpacity>
-        <TouchableOpacity 
+        <TouchableOpacity
           style={[styles.typeButton, type === 'income' && styles.typeButtonActive]}
           onPress={() => setType('income')}
         >
@@ -54,20 +54,20 @@ export default function AddScreen() {
         <Text style={styles.addButtonText}>Add Transaction</Text>
       </TouchableOpacity>
     </View>
-  )
+  );
 }
 
 const styles = StyleSheet.create({
   container: {
-    backgroundColor: "#FFFFFF",
+    backgroundColor: '#FFFFFF',
     flex: 1,
-    alignItems: "center",
-    justifyContent: "center",
+    alignItems: 'center',
+    justifyContent: 'center',
     padding: 20,
   },
   title: {
     fontSize: 24,
-    fontWeight: "bold",
+    fontWeight: 'bold',
     marginBottom: 30,
   },
   typeContainer: {
@@ -91,7 +91,7 @@ const styles = StyleSheet.create({
   input: {
     width: '100%',
     height: 50,
-    borderColor: "gray",
+    borderColor: 'gray',
     borderWidth: 1,
     borderRadius: 5,
     marginBottom: 20,
@@ -109,4 +109,4 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     fontSize: 16,
   },
-})
+});

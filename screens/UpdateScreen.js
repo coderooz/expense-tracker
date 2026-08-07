@@ -1,34 +1,34 @@
-import React, { useState } from 'react'
-import { StyleSheet, View, Text, TextInput, TouchableOpacity } from 'react-native'
-import { StatusBar } from 'expo-status-bar'
+import React, { useState } from 'react';
+import { StyleSheet, View, Text, TextInput, TouchableOpacity } from 'react-native';
+import { StatusBar } from 'expo-status-bar';
 
 export default function UpdateScreen({ route, navigation }) {
-  const [description, setDescription] = useState(route?.params?.description || '')
-  const [amount, setAmount] = useState(route?.params?.amount?.toString() || '')
-  const [type, setType] = useState(route?.params?.type || 'expense')
+  const [description, setDescription] = useState(route?.params?.description || '');
+  const [amount, setAmount] = useState(route?.params?.amount?.toString() || '');
+  const [type, setType] = useState(route?.params?.type || 'expense');
 
   const handleUpdate = () => {
     if (!description || !amount) {
-      alert('Please enter description and amount.')
-      return
+      alert('Please enter description and amount.');
+      return;
     }
-    console.log({ description, amount, type })
-    navigation.goBack()
-  }
+    console.log({ description, amount, type });
+    navigation.goBack();
+  };
 
   return (
     <View style={styles.container}>
       <StatusBar style="auto" />
       <Text style={styles.title}>Update Transaction</Text>
-      
+
       <View style={styles.typeContainer}>
-        <TouchableOpacity 
+        <TouchableOpacity
           style={[styles.typeButton, type === 'expense' && styles.typeButtonActive]}
           onPress={() => setType('expense')}
         >
           <Text style={styles.typeButtonText}>Expense</Text>
         </TouchableOpacity>
-        <TouchableOpacity 
+        <TouchableOpacity
           style={[styles.typeButton, type === 'income' && styles.typeButtonActive]}
           onPress={() => setType('income')}
         >
@@ -54,7 +54,7 @@ export default function UpdateScreen({ route, navigation }) {
         <Text style={styles.updateButtonText}>Update Transaction</Text>
       </TouchableOpacity>
     </View>
-  )
+  );
 }
 
 const styles = StyleSheet.create({
@@ -67,7 +67,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: 24,
-    fontWeight: "bold",
+    fontWeight: 'bold',
     marginBottom: 30,
   },
   typeContainer: {
@@ -109,4 +109,4 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     fontSize: 16,
   },
-})
+});

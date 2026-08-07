@@ -1,0 +1,24 @@
+# Normalize line endings to LF on check-in.
+* text=auto eol=lf
+
+# Binary assets — never normalize or diff.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.mp4 binary
+*.aab binary
+*.apk binary
+
+# Lockfile stays stable for CI.
+package-lock.json -diff linguist-generated=true
+
+# Linguist overrides for generated / vendored content.
+assets/** linguist-vendored
+node_modules/** linguist-vendored

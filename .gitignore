@@ -31,10 +31,21 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.local
 .env*.local
+
+# keep the example env template
+!.env.example
 
 # typescript
 *.tsbuildinfo
+
+# testing / coverage
+coverage/
+*.lcov
+*.log
+logs/
 
 # generated native folders
 /ios
@@ -43,3 +54,7 @@ yarn-error.*
 # local MCP tooling config (never commit — machine-specific)
 .mcp-runtime.json
 *.project-mcp.json
+
+# Firebase native config (needed only for expo prebuild / native builds)
+google-services.json
+GoogleService-Info.plist

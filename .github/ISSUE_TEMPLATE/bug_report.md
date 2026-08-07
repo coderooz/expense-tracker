@@ -1,23 +1,35 @@
 ---
 name: Bug Report
-about: Report a bug in the expense tracker
+about: Report a bug to help us improve the expense tracker
+title: '[Bug]: '
+labels: bug
+assignees: ''
 ---
 
-## Bug Description
-Description of the bug
+**Describe the bug**
+A clear and concise description of what the bug is.
 
-## Steps to Reproduce
+**To Reproduce**
+Steps to reproduce the behavior:
 1. Go to '...'
-2. Click on '...'
-3. See error
+2. Tap on '....'
+3. Scroll down to '....'
+4. See error
 
-## Expected Behavior
-What should happen
+**Expected behavior**
+A clear and concise description of what you expected to happen.
 
-## Screenshots
-If applicable
+**Actual behavior**
+A clear and concise description of what actually happened.
 
-## Environment
-- OS: [e.g., macOS, Windows]
-- React Native Version: [e.g., 0.81.5]
-- Expo SDK: [e.g., 54]
+**Screenshots / Screen recording**
+If applicable, add screenshots or a screen recording to help explain the problem.
+
+**Environment (please complete the following):**
+- Device: [e.g. Pixel 8, iPhone 15]
+- OS: [e.g. Android 14, iOS 17]
+- Expo SDK: [e.g. 57]
+- App version: [e.g. 1.0.0]
+
+**Additional context**
+Add any other context about the problem here.
